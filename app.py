@@ -19,7 +19,7 @@ def get_user():
     query = f"SELECT * FROM users WHERE id = {user_id}"  # vulnerable
     result = conn.execute(query)
     return str(result.fetchall())
-
+# Testing for the secret scan
 # ❌ 2. Command Injection
 @app.route("/run")
 def run_command():
